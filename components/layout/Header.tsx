@@ -26,11 +26,11 @@ export default function Header() {
   return (
     <header className="bg-white shadow-md sticky top-0 z-50">
       <div className="container mx-auto px-4">
-        <div className="flex items-center justify-center h-20 relative">
+        <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link
             href="/"
-            className="absolute left-4 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded"
+            className="focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded"
             aria-label="Acasă - GVR Auto Service"
           >
             <div className="flex items-center">
@@ -42,7 +42,7 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation - Centrat */}
-          <nav className="hidden lg:flex items-center space-x-8" aria-label="Navigare principală">
+          <nav className="hidden lg:flex items-center space-x-8 absolute left-1/2 transform -translate-x-1/2" aria-label="Navigare principală">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
@@ -55,7 +55,7 @@ export default function Header() {
           </nav>
 
           {/* CTA Button - Desktop */}
-          <div className="hidden lg:flex items-center absolute right-4">
+          <div className="hidden lg:flex items-center">
             <a
               href="tel:+40745998660"
               className="cta-pulse bg-primary text-white px-6 py-3 rounded-lg font-semibold flex items-center space-x-2 hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2"

@@ -3,6 +3,7 @@ import { Inter, Poppins } from 'next/font/google'
 import './globals.css'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
+import FloatingContactButton from '@/components/ui/FloatingContactButton'
 
 const inter = Inter({
   subsets: ['latin'],
@@ -95,6 +96,7 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <FloatingContactButton />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
