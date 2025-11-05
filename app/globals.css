@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #c8102e;
+  --primary-dark: #8b0e1a;
+  --neutral-dark: #1f2933;
+  --neutral-light: #f7f7f8;
+  --metallic: #b7b7b7;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--neutral-dark);
+  background-color: var(--neutral-light);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--neutral-dark);
+}
+
+/* Focus styles pentru accesibilitate */
+*:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+/* Smooth transitions */
+a,
+button {
+  transition: all 0.2s ease;
+}
+
+/* Touch targets mari pentru mobile */
+button,
+a {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Industrial accent lines */
+.industrial-line {
+  position: relative;
+}
+
+.industrial-line::after {
+  content: '';
+  position: absolute;
+  bottom: -8px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--primary) 0%, var(--primary-dark) 100%);
+}
+
+/* Card hover effect */
+.card-hover {
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card-hover:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(200, 16, 46, 0.15);
+}
+
+/* CTA pulse effect */
+.cta-pulse {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta-pulse:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 24px rgba(200, 16, 46, 0.3);
+}
+
+.cta-pulse:active {
+  transform: scale(0.98);
+}
+
+/* Lazy loading blur placeholder */
+.lazy-blur {
+  filter: blur(10px);
+  transition: filter 0.3s;
+}
+
+.lazy-blur.loaded {
+  filter: blur(0);
+}
+
+/* Skip to main content pentru accesibilitate */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--primary);
+  color: white;
+  padding: 8px 16px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--neutral-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--metallic);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
